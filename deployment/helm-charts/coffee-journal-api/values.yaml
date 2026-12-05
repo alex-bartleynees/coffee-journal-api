@@ -5,7 +5,7 @@ namespace: "coffee-journal"
 image:
   repository: creativefree/coffee-journal-api
   pullPolicy: IfNotPresent
-  tag: "b00cc1c"
+  tag: "36dbd65"
 
 imagePullSecrets: []
 nameOverride: ""
